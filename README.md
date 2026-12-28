@@ -14,15 +14,17 @@ Food and drink is 70% of payments but only 5% of the money
 Grants are the largest category: 65 payments, about $2.27 million (26%)
 Teaching hospitals received 46% of the money from only 478 payments
 
-What is in the workbook?
-Sheet --->	Content
-Dashboard	----->    Key numbers, charts and filters
-Analysis ------>	Pivot tables
-Dashboard Data	-------> Pivot tables behind the dashboard
-Clean ------>	Cleaned data, one row per payment
-Cleaning Log ------->	Every cleaning step and why
-Data Dictionary ------->	Meaning of each column
-Lookups ------->	Short names and the review threshold
+What is in the workbook
+
+| Sheet | Content |
+
+| Dashboard | Key numbers, charts and filters |
+| Analysis | Pivot tables |
+| Dashboard Data | Pivot tables behind the dashboard |
+| Clean | Cleaned data, one row per payment |
+| Cleaning Log | Every cleaning step and why |
+| Data Dictionary | Meaning of each column |
+| Lookups | Short names and the review threshold |
 
 "Needs review" marks payments above the 99th percentile (about $5,750). It does not mean anything is wrong.
 
